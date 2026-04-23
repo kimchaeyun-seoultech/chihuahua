@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title></title>
+	<style>
+		@font-face {
+    font-family: 'SpokaHanSansNeo';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SpoqaHanSansNeo-Medium.woff') format('woff');
+    font-display: swap;}
+    @font-face {
+    font-family: 'BookkMyungjo';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Bd.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;}
+		*{margin:0; padding:0;font-family: 'SpokaHanSansNeo'}
+       header{position:fixed; top:0; left: 0; width:100%; z-index:1000;background:linear-gradient(to bottom, rgba(255, 255, 255, 1)0%, rgba(255, 255, 255, 0)100%);backdrop-filter: blur(8px);}
+       main{padding-top: 300px; margin: 0 auto;width: 100%;}
+       .container{width: 1000px; margin: 0 auto;justify-content: space-between; padding: 30px 60px;display: flex;}
+       .logo{font-size: 1.2rem;font-weight: 900;}
+       .section1_intro{display: flex;justify-content: space-between;align-items: stretch;margin-top: 30px;}
+       .intro_text{width: 50%; text-align: right; padding-right: 50px;display: flex; flex-direction: column;justify-content:fixed-end;}
+       .intro_text h1{font-size: 4rem; font-weight: 900; margin-bottom: 40px;}
+       .intro_text p{font-size: 1.1rem; color: #888; font-weight: 500; margin-bottom: 5px;}
+       .gif_image{width: 50%;display: flex;}
+       .gif_image img{width: 100%; max-width: 550px; display: block;}
+       .section2_black{background: linear-gradient(to bottom, #fff 0%,#000 30%, #000 100%);color: #fff; padding: 100px 0; text-align: center;}
+       .black_container{width: 1000px; margin: 0 auto;}
+       .mid_text{font-size: 1.5rem; margin-bottom: 20px;  margin-top: 150px; margin-bottom: 250px; color: black;}
+       .big_text{font-size: 5rem; font-weight: 900; margin-bottom:50px; }
+       .main_chihuahua{width: 500px; height: auto; margin-bottom: 100px;}
+       @keyframes scroll {0%{transform: translateX(0);}100%{transform: translateX(calc(-350px * 8));}}
+       .meme_text{ width:100%; padding: 300px 0 200px 0; align-items: center; text-align: center; color: #FFF; margin: 0;
+       	background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url(background.jpg);background-size: cover;
+   			background-attachment: fixed;}
+       .desc_container p{font-size: 1.25rem; line-height: 1.8; font-weight: 100; letter-spacing: -0.02em; margin-top:0px;margin-bottom: 350px;}
+       .warning_section{width: 100%; padding: 400px 0; display: flex; justify-content: center; align-items: center; background: linear-gradient(to top, #fff 0%,#000 30%, #000 100%);}
+       .warning_text{font-family: 'BookkMyungjo';font-size: 4rem; font-weight: 900; color: #ff0000;}
+       .title{width: 100%; background-color:#fff; display: flex; justify-content: center; align-items: center;}
+       .title img{width: 1100px; height: auto; display: block;}
+       nav ul{display: flex;list-style: none;gap: 40px; font-size: 1.2rem; font-weight: 700;}
+       nav ul li a{text-decoration: none;color: #000; display: inline-block; transition: 0.3s ease;}
+       nav ul li a:hover{color: rgb(255, 0, 0); transform: translateY(-5px);}
+	</style>
+</head>
+<body>
+    <header>
+    	<div class="container">
+    	<div class="logo">
+    		How<br>To<br>Train<br>CHIHUAHUA
+    	</div>
+    	<nav>
+    		<ul>
+    			<li><a href="#">About</a></li>
+    			<li><a href="#">Guideline</a></li>
+    			<li><a href="#">Caution</a></li>
+    			<li><a href="#">Checklist</a></li>
+    		</ul>
+    	</nav>
+    </header>
+    <main>
+    	<section class="section1_intro">
+    		<div class="intro_text">
+    			<h1>이 짤을 아시나요?</h1>
+    			<p>개를 쓰다듬는 건...</p>
+    			<p>세상에서 가장 편안한 휴식이에요.</p>
+    		</div>
+    		<div class="gif_image">
+    			<img src="Relax chihuahua.gif">
+    		</div>
+    	</section>
+    	<section class="section2_black">
+    		<div class="black_container">
+    			<p class="mid_text">그럼..</p>
+    			<h2 class="big_text">치와와는 아시나요?</h2>
+    			<img src="title_chihuahua.png" class="main_chihuahua">
+    		</div>
+    	</section>
+    	<section class="meme_text">
+    		<div class="desc_container">
+    			<p>수많은 밈(meme)으로 알려진 치와와라는 견종,
+    			<br>단지 화면 너머로 전해진 편린만으로 입양이라는
+    		    <br>거대한 운명을 선택하는 것은 당신의 삶에 유예 없는
+    		    <br>모험을 던지는 일과 같습니다.</p>
+    		</div>
+    	</section>
+    	<section class="warning_section">
+    		<h3 class="warning_text">당신은 감당할 준비가 되었는가.</h3> 
+    	</section>
+    	<section class="title">
+    			<img src="main.jpg">
+    	</section>
+    </main>
+</body>
+</html>
